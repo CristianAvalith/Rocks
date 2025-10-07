@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1-entrypoint", "1-entrypoint", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2-core", "2-core", "{C7DB82FF-A5E5-48BD-A52A-51513FB9BD55}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3-infrastructure", "3-infrastructure", "{8E678FA3-1B8F-4503-BA9B-F6D1421D2C32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomRock.Application", "ZoomRock.Application\ZoomRock.Application.csproj", "{10A9A949-4739-453D-9207-D12CDEEE6B27}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomRock.Api", "ZoomRock.Api\ZoomRock.Api.csproj", "{E53F7118-E113-0A97-59D9-F84FCA7A47E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomRock.CrossCutting", "ZoomRock.CrossCutting\ZoomRock.CrossCutting.csproj", "{FA3EB63D-A85C-45E8-851C-16437B6707D7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomRock.Core", "ZoomRock.Core\ZoomRock.Core.csproj", "{C85DB45A-5D72-4D6E-B8C9-D187D8E91136}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZoomRock.Persistance", "ZoomRock.Persistance\ZoomRock.Persistance.csproj", "{7E442B4D-9EE1-4B1B-AF3B-94140B449F36}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10A9A949-4739-453D-9207-D12CDEEE6B27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10A9A949-4739-453D-9207-D12CDEEE6B27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10A9A949-4739-453D-9207-D12CDEEE6B27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10A9A949-4739-453D-9207-D12CDEEE6B27}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E53F7118-E113-0A97-59D9-F84FCA7A47E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E53F7118-E113-0A97-59D9-F84FCA7A47E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E53F7118-E113-0A97-59D9-F84FCA7A47E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E53F7118-E113-0A97-59D9-F84FCA7A47E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA3EB63D-A85C-45E8-851C-16437B6707D7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA3EB63D-A85C-45E8-851C-16437B6707D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA3EB63D-A85C-45E8-851C-16437B6707D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA3EB63D-A85C-45E8-851C-16437B6707D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C85DB45A-5D72-4D6E-B8C9-D187D8E91136}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C85DB45A-5D72-4D6E-B8C9-D187D8E91136}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C85DB45A-5D72-4D6E-B8C9-D187D8E91136}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C85DB45A-5D72-4D6E-B8C9-D187D8E91136}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7E442B4D-9EE1-4B1B-AF3B-94140B449F36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E442B4D-9EE1-4B1B-AF3B-94140B449F36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E442B4D-9EE1-4B1B-AF3B-94140B449F36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E442B4D-9EE1-4B1B-AF3B-94140B449F36}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10A9A949-4739-453D-9207-D12CDEEE6B27} = {C7DB82FF-A5E5-48BD-A52A-51513FB9BD55}
+		{E53F7118-E113-0A97-59D9-F84FCA7A47E6} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FA3EB63D-A85C-45E8-851C-16437B6707D7} = {8E678FA3-1B8F-4503-BA9B-F6D1421D2C32}
+		{C85DB45A-5D72-4D6E-B8C9-D187D8E91136} = {C7DB82FF-A5E5-48BD-A52A-51513FB9BD55}
+		{7E442B4D-9EE1-4B1B-AF3B-94140B449F36} = {8E678FA3-1B8F-4503-BA9B-F6D1421D2C32}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6009C12-1377-465C-9E58-36271039E683}
+	EndGlobalSection
+EndGlobal

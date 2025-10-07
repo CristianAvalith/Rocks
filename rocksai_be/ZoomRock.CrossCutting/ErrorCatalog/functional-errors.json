@@ -1,0 +1,65 @@
+﻿{
+  "Language": "es-ES",
+  "Messages": [
+    {
+      "Key": "NOT_NULL",
+      "Code": "001",
+      "Value": "El parámetro de entrada {0} no fue recibido."
+    },
+    {
+      "Key": "NOT_FOUND",
+      "Code": "002",
+      "Value": "no existe."
+    },
+    {
+      "Key": "SERVICE_UNAVAILABLE",
+      "Code": "003",
+      "Value": "Servicio no disponible"
+    },
+    {
+      "Key": "MISSING_PARAMETERS",
+      "Code": "004",
+      "Value": "Uno o más parámetros no fueron proporcionados."
+    },
+    {
+      "Key": "DZI_NOT_FOUND",
+      "Code": "005",
+      "Value": "El archivo DZI no ha sido encontrado."
+    },
+    {
+      "Key": "TILE_NOT_FOUND",
+      "Code": "006",
+      "Value": "El archivo Tile no ha sido encontrado."
+    },
+    {
+      "Key": "WELL_FOLDER_NOT_FOUND",
+      "Code": "007",
+      "Value": "No se ha encontrado la carpeta Wells"
+    },
+    {
+      "Key": "ROCK_NOT_FOUND",
+      "Code": "008",
+      "Value": "No se ha encontrado la Roca"
+    },
+    {
+      "Key": "MARK_NOT_FOUND",
+      "Code": "009",
+      "Value": "No se ha encontrado la marca"
+    },
+    {
+      "Key": "FORMAT_IMAGE_ERROR",
+      "Code": "010",
+      "Value": "El archivo debe ser una imagen jpg, jpeg o png"
+    },
+    {
+      "Key": "DETAIL_NOT_FOUND",
+      "Code": "011",
+      "Value": "Detalle inexistente"
+    },
+    {
+      "Key": "IMAGE_DETAIL_NOT_FOUND",
+      "Code": "012",
+      "Value": "Imagen inexistente"
+    }
+  ]
+}
