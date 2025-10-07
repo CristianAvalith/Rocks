@@ -1,15 +1,44 @@
-POV - Aplicación de Rocas 10/4/25
-1. Agregar el network
-docker network create zoom-rock
+# POV - Aplicación de Imágenes
+Requisitos previos
 
-2. Crear el contendedor para la base de datos.
-* docker-compose up --build
+Tener instalado .NET SDK 8.0
 
-3. Teniendo la carpeta Well (pozos) con una carpeta por pozo y dentro las imagenes crear la base de datos, abriendo el CMD desde ZoomRock.Api
-* dotnet ef database update  --project ../ZoomRock.Persistance/ZoomRock.Persistance.csproj --startup-project ZoomRock.Api.csproj
+Tener instalado y configurado SQL Server
 
--- Nota: 
-Si el comando no funciona, verificar la conexión a la base de datos, puerto 5410.
-Si el comando no funciona, asegurarse tener instalada la herramienta: dotnet tool install --global dotnet-ef
+⚙️ Configuración inicial
 
-4. Generar los tiles ejecutando el metodo de geneción de tiles. 
+Configurar la cadena de conexión
+En el archivo appsettings.Development.json, actualiza la cadena de conexión para apuntar a tu instancia local de SQL Server.
+Ejemplo:
+
+"ConnectionStrings": {
+  "DefaultConnection": "Server=localhost;Database=POV;Trusted_Connection=True;TrustServerCertificate=True;"
+}
+
+
+Preparar las imágenes
+Asegúrate de tener la carpeta Well (pozos) en la raíz del proyecto, con una carpeta por pozo, y dentro de cada una las imágenes correspondientes.
+Ejemplo de estructura:
+
+Well/
+├── PozoA/
+│   ├── img1.jpg
+│   ├── img2.jpg
+├── PozoB/
+    ├── img1.jpg
+    ├── img2.jpg
+
+
+Ejecutar la aplicación
+Desde la carpeta del proyecto API, corre el siguiente comando en la terminal:
+
+dotnet run
+
+📘 Documentación Swagger
+
+Una vez levantado el proyecto, podés acceder a la documentación interactiva en:
+👉 http://localhost:5411/swagger/index.html
+
+🧠 Nota
+
+Para generar los tiles (mosaicos) se debe ejecutar el primer metodo del swagger. El cual toma los archivos de wells y crea las rocas en la base y la carpeta tiles. 
